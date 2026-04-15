@@ -1,0 +1,38 @@
+
+<html>
+    <head>
+    <script src="Z:\SEM 2\WDT PROGRAM\jfile.js"></script>
+    <style>
+        #content {
+            width:300px;
+            padding:20px;
+            background-color:lightblue;
+            text-align:center;
+            margin-top:10px;
+            display:block;
+        }
+        button{
+            margin:5px;
+        }
+    </style>
+    </head>
+    <body>
+        <button id="slideUp">Slide Up</button>
+          <button id="slideDown">Slide Down</button>
+            <button id="toggle">Toggle</button>
+            <div id="content">This is a sliding content box</div>
+        <script>
+            $(document).ready(function() {
+                $("#slideUp").click(function() {
+                    $("#content").slideUp();
+                });
+                $("#slideDown").click(function() {
+                    $("#content").slideDown();
+                });
+                $("#toggle").click(function() {
+                    $("#content").toggle();
+                });
+            });
+        </script>
+    </body>
+</html>
